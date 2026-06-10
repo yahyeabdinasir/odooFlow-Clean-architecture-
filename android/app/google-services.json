@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "95356672913",
+    "project_id": "hr-test-fe4eb",
+    "storage_bucket": "hr-test-fe4eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:95356672913:android:897cab94321d9827e59830",
+        "android_client_info": {
+          "package_name": "com.example.cleanodoo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1ae30ZVCOh5NpVYoYVynVl2Nd4gm2TeI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:95356672913:android:da4b2dec77208b25e59830",
+        "android_client_info": {
+          "package_name": "com.hr.test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1ae30ZVCOh5NpVYoYVynVl2Nd4gm2TeI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

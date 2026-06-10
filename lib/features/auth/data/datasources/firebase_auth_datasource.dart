@@ -1,9 +1,12 @@
-import 'package:cleanodoo/features/auth/data/models/employee_model.dart';
+
+abstract class FirebaseAuthDatasource {
+  Future<String> registerEmployee({
+    required String email,
+    required String password,
+  });
+
+  Future<String> login({required String email, required String password});
 
 
-abstract class OdooAuthDataSource{
-  future<EmpoloyeeModel?>  getEmployee(){
-
-  }
+  Future<void> logout();
 }
-// EmpoloyeeModel
