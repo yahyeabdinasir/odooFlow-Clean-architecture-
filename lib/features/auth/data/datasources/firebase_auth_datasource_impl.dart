@@ -36,9 +36,10 @@ class FirebaseAuthDataSourceImpl
       email: email,
       password: password,
     );
- final credential =
+
     return credential.user!.uid;
   }
+
 
   @override
   Future<void> logout() async {
