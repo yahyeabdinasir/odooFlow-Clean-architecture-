@@ -2,12 +2,12 @@ import 'dart:convert';
 
 import 'package:cleanodoo/features/auth/domain/entities/employee.dart';
 
-class EmpoloyeeModel extends Empoyee {
+class EmpoloyeeModel extends Employee {
   EmpoloyeeModel({
     required super.id,
     required super.name,
     required super.email,
-    super.firebaseIuid,
+    super.firebaseUid,
   });
 
 
@@ -16,7 +16,7 @@ class EmpoloyeeModel extends Empoyee {
         id: json['id'],
         name: json['name'],
         email: json['email'],
-      firebaseIuid : json['firebaseIuid']
+      firebaseUid : json['firebaseUid']
     );
   }
 
@@ -26,7 +26,7 @@ class EmpoloyeeModel extends Empoyee {
       'id': id,
       'name': name,
       'email': email ,
-      'firebaseIuid' : firebaseIuid,
+      'firebaseUid' : firebaseUid,
     };
   }
 

@@ -1,18 +1,18 @@
-class Empoyee {
+class Employee {
   final int id;
 
   final String name;
 
   final String email;
 
-  final String? firebaseIuid;
+  final String? firebaseUid;
 
 
-  Empoyee({
+  Employee({
     required this.id,
     required this.name,
     required this.email,
-    this.firebaseIuid,
+    this.firebaseUid,
 
 
   });
